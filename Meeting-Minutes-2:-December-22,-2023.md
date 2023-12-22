@@ -5,12 +5,12 @@
   - will need to buy fan
   - Eric has a rpi3 with all of this already, can we use it?
 - will look into r-pi pico and capabilities
-- [Raspberry Pi Camera Module 3 Wide] (https://www.pishop.ca/product/raspberry-pi-camera-module-3-wide/?src=raspberrypi) $50
+- [Raspberry Pi Camera Module 3 Wide](https://www.pishop.ca/product/raspberry-pi-camera-module-3-wide/?src=raspberrypi) $50
 - look into gps vs wifi for localization
 
 # Housing - Cam
 - potential hunting camera - expensive, complex
-- [PETG platics] (https://www.acmeplastics.com/what-is-petg) - used for rocketry, could be good for adverse elements, can be printed
+- [PETG platics](https://www.acmeplastics.com/what-is-petg) - used for rocketry, could be good for adverse elements, can be printed
   - would have to mock up a design for this 
   - can the camera see out of this? 
 - potential metal box
