@@ -38,7 +38,8 @@
   - Transfer learning?
 
 # Other - Eric
-- TBA
-- Unmovable errands
+- Looking into starting Gantt chart
+- Checking into any other PM tools we may need or that can add value
+- Haven't had a chance to look into website much, still need to decide if building from scratch is the best course of action
   
 
