@@ -25,6 +25,7 @@
 - beginning work on project proposal response
 - prelim BOM submitted
   - ordered rpi NoIR cam v3
+- updated github to include version control for .stl files for 3d designs
 
 
  
