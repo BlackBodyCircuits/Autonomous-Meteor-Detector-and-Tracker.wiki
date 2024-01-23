@@ -1,5 +1,7 @@
 Questions for Dr. Herd
 
+note - GFN = Global Fireball Network
+
 Q: Take us through how you would hope to use this device?
 A: GFN applications mostly. want to get to meteorites quickly! faster is better
 
@@ -27,78 +29,76 @@ Q: Will the device be brought inside every morning after being deployed? How lon
 A: leave out for several years, ideally in a static spot, only go out to service, otherwise they're networked and can be checked remotely
 - we're hoping to use internet to monitor devices, prototype is really a camera to stream data to online ML model
 - with more connectivity, worth looking at "streaming" model
-- cost of having cellular access, monthly data service, cost of pulling data
+- cost for having cellular access, monthly data service, cost for pulling data
 
 Q: The All-Sky Fireball network mentions it observes meteors that are brighter than Venus.
 Is there a similar parameter for the meteors this device will detect?
 A: any fireballs! detection limit in paper about GFN, legacy information from plots there about detections
-- ability to pick up faint or bright objects
-- long exposure times allow bright fireballs to cut out starts, can go back to 
-- dynamic range of camera should show background starts, multiple exposures(check previous exposure) from the night to see trajectory
+- ability to pick up bright objects
+- long exposure times allow bright fireballs to hide stars, can go back to previous exposure to see stars to determine trajectory
 - fireball is particularly bright meteor, these are not specifically meteor cameras
 - meteor is any size of flying object
-- we're looking for larger, brighter stuff
+- we're looking for larger, brighter fireballs
 
 
 
 NOTES FROM FIRST MEETING
-- Can email postdoc(Nick, Steven knows) about seeing working Desert fireball network camera - it's in his lab
-- part of global fireball network, part of western canada
-- need high precision on timing of fireball, relatively easy to deploy
-- upgrades to hardware would be great, drivers showing age
+- Can email Dr. Herd's postdoc Nick(whom Steven knows) about seeing working Desert Fireball Network camera - it's in Dr. Herd's lab
+- part of Global Fireball Network, we cover Western Canada
+- need high precision on timing of fireball, and device must be relatively easy to deploy
+- upgrades to hardware would be great, drivers are showing age
 - improvements to how fireballs are tracked
-- most interested in possible meteorites
-- multiple cameras can triangulate, which hasn't happened before the global network
-- projected fall zones -> tried in August
-- observations can show fallzones or orbits
+- most interested in possible meteorites -> picking them up faster is better!
+- multiple cameras can triangulate where a fireball lands, which hasn't happened before the global network
+- trying to calculate fall zones -> tried in August
+- observations can show fall zones or orbits
 - could see fireball from top of Tory, despite light pollution
-- other camera from miquelon
-- shutter leads to "string of pearls" - with 30 second exposures
+- other camera from Miquelon Lake
+- long shutter time leads to "string of pearls" - with 30 second exposures
 - from two cameras we can predict trajectory
 - utility is seeing where meteorites drop to get them as quickly as possible
 - can also determine orbits from some of this data (application)
-- desert fireball network - observations from 3 different observatories will automatically alert someone
-- doorbell cameras, civilian viewers, query observatories to see if we have any data to process
-- want larger dataset, more cameras to hopefully detect more fireballs?
+- Desert Fireball Network - observations from 3 different observatories will create automatic alert of an event
+- also use doorbell cameras, security cameras, query observatories after they hear of an event
+- want larger dataset, more cameras to hopefully detect more fireballs
 - if better timing data can be gotten cheaply, instead of with DSLR lenses with 30 second intervals, that would be great
-- have a few cameras spread throughout Alberta, want overlap between cameras to determine where meteors fall, less overlap to determine possible orbits
-- dark red - 75km range
-- meteorite found using 2 observation posts and other data from security cameras led to finding
+- have a few cameras spread throughout Alberta, want overlap between cameras to determine where meteorites fall or orbits of meteors
+- meteorite found using 2 observation posts and other data from local security cameras
 - digital DSLRs are showing age - requiring repair or replacement
 - hoping for more durable or cheaper alternative
 
 - Rasbperry pis as cheaper alternative
-- most expensive component - digital LSR, hard to get one
+- most expensive component - digital LSR, hard to get
 - data reduction and cost reduction
 
 diagnostic mode?
-- issue - lots of downtime, even ones in lab.
+- issue - lots of downtime, even in lab.
 - trying to diagnose is tricky
-- in field, although intended to be automated, will check after hearing about fireball
-- it's been down for 3 weeks and we didn't know
-- w/o regualr intervention, can go down w/o knowing
+- in field, although intended to be automated, current devices are usually checked after hearing about fireball
+- but the device at that site could have been down for 3 weeks without anyone knowing
+- w/o regular intervention, can go down w/o knowing
 - error checking vs. diagnostic mode - way to check in to indicate if something needs attention
 - "camera obstruction" could be a status, "angle off"
 - status messages can be done, diagnostics(and self-resolving them) could be trickier
 - remote diagnostics would be very helpful - error or something needing following up on
 
 data for training?
-- might have access to desert fireball network data
+- might have access to Desert Fireball Network data
 - lots of data stored on Alberta camera hard drives
 - hard drives get full - mostly overwrite, but could be useful to hold data
-- Tory building - light pollution, will have 2 full drives soon
+- camera on Tory building - will have 2 full drives soon
 - machine learning to get true positives, requires lots of training data
-- ML methods are brittle, requires data that is similar to what we'll see in the wild, hence why Alberta data is ideal
+- ML methods are brittle, requires data that is similar to what we'll see in the wild, hence why data from Alberta is ideal
 - will have access to data
-- we have images of blank sky
-- 30 second exposures all through the night, lots of blank sky images, all stored on board
-- video camera that is triggered under certain conditions, some kind of threshold, triggered to take video
+- we will also have plenty of images of blank sky
+- 30 second exposures all through the night, lots of blank sky images, all stored onboard
+- video camera that is triggered under certain conditions, some kind of threshold
 
 Other data? raw images? labels of data? position, time?
-- positional data and orientation known from cameras
+- positional data and orientation known from camera sites
 - date and time code as well
 - thumbnail and high resolution image
-- send question as email to find more details
+- send questions in email to Dr. Herd to find more details
 
 mostly autonomous, how are you doing current detection?
 - not autonomous, typically query when there is an event someone else observes
@@ -107,8 +107,8 @@ mostly autonomous, how are you doing current detection?
 showed our basic housing
 - ideally hobbyists could get these devices to increase coverage
 - lots of volume, limited budget
-- hopefully they can take what we make
+- hopefully they can take what we make and improve upon it
 
-will get in touch with postdoc Nick to see about seeing cameras
-send questions about data collection, he'll forward to other project members
-3 weeks to a month to talk again?
+will get in touch with Dr. Herd's postdoc Nick to see about going to see their current cameras
+send questions about data collection, Dr. Herd will forward to other project members
+3 weeks to a month to talk again
