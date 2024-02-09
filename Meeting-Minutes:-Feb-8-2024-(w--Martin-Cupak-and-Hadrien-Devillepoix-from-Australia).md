@@ -1,0 +1,1 @@
+[Meeting with Australian DFN Researchers - Feb 8 2024.pdf](https://github.com/BlackBodyCircuits/Autonomous-Meteor-Detector-and-Tracker/files/14217731/Meeting.with.Australian.DFN.Researchers.-.Feb.8.2024.pdf)
